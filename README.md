@@ -1,4 +1,4 @@
-# Shopping Mall Application
+# Shopping Mall Application (CS-3332)
 
 A Java-based e-commerce application built with an **asynchronous, event-driven architecture** using a custom message broker pattern. This console-based shopping mall system provides comprehensive functionality for customers, staff, and administrators with role-based access control.
 
